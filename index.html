@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./layout.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="gradient">
+    <div class="container">
+      <h1 class="text-center text-[midnightblue] text-[35px] font-[600]">
+        Todo List
+      </h1>
+      <div class="flex justify-center">
+        <form class="w-[400px] flex items-center mt-[20px]">
+          <input
+            type="text"
+            class="border-[2px] border-[midnightblue] border-solid w-full border-r-[0px] px-[10px] focus:outline-none rounded-tl-[5px] rounded-bl-[5px] py-[6px]"
+            placeholder="Axtarın..."
+            id="search"
+          />
+          <div
+            class="bg-[midnightblue] h-full px-[10px] border-[2px] border-[midnightblue] border-solid border-l-[0px] cursor-pointer rounded-tr-[5px] rounded-br-[5px] flex items-center"
+          >
+            <i class="fa-solid fa-magnifying-glass text-white"></i>
+          </div>
+        </form>
+      </div>
+      <form id="add">
+        <h3 class="text-[midnightblue] text-[23px] font-[600]">
+          Todo əlavə edin:
+        </h3>
+        <div class="relative max-w-[fit-content]">
+          <input
+            type="text"
+            class="w-[500px] py-[8px] px-[15px] border-solid border-color-[midnightblue] border-b-[1px] focus:outline-none"
+            placeholder="Todo əlavə edin"
+            id="addInput"
+          />
+          <i
+            class="fa-solid fa-plus absolute left-[0] top-[15px] text-[12px] text-[midnightblue]"
+          ></i>
+          
+        </div>
+        <button class="border-[1px] border-solid border-[midnightblue] mt-[20px] px-[20px] cursor-pointer hover:bg-[midnightblue] hover:text-[white] duration-[.3s] py-[5px] text-[midnightblue]">Əlavə Edin</button>
+      </form>
+      <h3 class="text-[midnightblue] text-[23px] font-[600] text-center">Ediləcəklər Siyahısı</h3>
+      <ul class="flex flex-col gap-[10px] mt-[40px]" id="todos">
+        
+      </ul>
+      <div class="flex justify-center">
+        <img src="https://cdni.iconscout.com/illustration/premium/thumb/page-not-found-7621844-6166998.png" alt="" class="w-[300px] hidden" id="not">
+      </div>
+      <button class="border-[1px] border-solid border-[red] mt-[10px] py-[4px] px-[20px] text-[midnightblue] hover:bg-[red] hover:text-[white] duration-[.3s] cursor-pointer hidden" id="removeAll">Hamısını Sil</button>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
